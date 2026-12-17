@@ -1,0 +1,21 @@
+robot:
+  port: COM3
+  id: follower_arm
+  cameras:
+    overview:
+      index_or_path: 0
+      width: 640
+      height: 480
+      fps: 15
+    handcamera:
+      index_or_path: 2
+      width: 640
+      height: 480
+      fps: 15
+
+dataset:
+  # Set this to the repo_id printed/created by recode_v0.py.
+  repo_id: Iwas-6127/my_pick_test_color_YYYYMMDD_HHMMSS
+  # Optional local dataset directory; omit or set to null to use the default.
+  root: null
+  episode: 0
